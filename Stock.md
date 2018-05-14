@@ -1,3 +1,7 @@
+PPL-Stock verwaltet das Inventar wie Ski, Skistöcke, ... Es speichert unten aufgeführte Attribute sowie den aktuellen Status (frei, verliehen, reserviert). Über die API sollen neuen Items angelegt oder bestehende verändert oder gelöscht werden können.
+
+// TODO: Stöcke, Query und Mutations
+
 ```graphql
 type Ski {
   id: Int!
