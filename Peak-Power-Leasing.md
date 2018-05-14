@@ -2,6 +2,8 @@
 
 API und Systemdesign für einen Prototyp des Ski-Verleih-Systems "Peak Power Leasing".
 
+Die GraphQL Schnittstelle ist unter `https://ppl-[team].herokuapp.com/graphql` zu finden.
+
 ## Komponenten
 
 | Komponente | Heroku | Postgres-DB | Email-Versand
