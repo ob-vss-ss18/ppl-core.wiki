@@ -1,3 +1,7 @@
+PPL-Customer verwaltet die Kunden und ihre Daten. Zusätzlich sollen Familienverhältnisse in einer Rabattgruppe festgehalten werden (nicht verpflichtend) über die Familienrabatte erfragt werden können (nur die Gruppe, nicht die Rabatte selbst speichern). Über die API können Kunden hinzugefügt, verändert oder gelöscht werden.
+
+// TODO: API
+
 ```graphql
 type Customer {
   id: Int!
@@ -24,7 +28,7 @@ enum Skill {
 }
 
 type Query {
-  customer(id: Int!): Customer
+  customer(user: User!, id: Int!): Customer
 }
 
 ```
