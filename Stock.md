@@ -66,8 +66,6 @@ enum Sex {
   UNI
   MALE
   FEMALE
-  GIRL
-  BOY
 }
 
 enum Condition {
