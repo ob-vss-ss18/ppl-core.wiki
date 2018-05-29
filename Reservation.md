@@ -1,7 +1,11 @@
 PPL-Reservation stellt dem Kunden die Möglichkeit, freie Items zu reservieren sowie seine eigenen Reservierungen einzusehen. Bei einer Reservierung muss der State des Items im ppl-stock entsprechend gesetzt werden.
 ```graphql
 type Reservation {
- // TODO:
+  id: Int!
+  cid: Int!
+  itemId: Int!
+  date_from: String!
+  date_to: String
 }
 
 type Query {
