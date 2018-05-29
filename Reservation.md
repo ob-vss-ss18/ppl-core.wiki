@@ -4,15 +4,16 @@ type Reservation {
   id: Int!
   cid: Int!
   itemId: Int!
-  date_from: String!
-  date_to: String
+  date_from: Date! // alternativ String!
+  date_to: Date    // gleiches gilt hier
 }
 
 type Query {
+  reservation(user: User!, id: Int!): Reservation
   reservations(user: User!, cid: Int): [Reservation]
 }
 
 type Mutation {
-  reserve(user: User!, cid: Int, itemId: Int): Boolean
+  reserve(user: User!, cid: Int!, itemId: Int!, date_from: Date!, date_to: Date): Boolean
 }
 ```
