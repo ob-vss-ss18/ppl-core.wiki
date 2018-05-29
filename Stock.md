@@ -15,8 +15,7 @@ type Ski {
   bodyheight: Int
   bodyweight: Int
   color: String
-  price_new: Float
-  usage_state: State
+  price_new: Float!
   condition: Condition
   availability: Availability
 }
@@ -33,7 +32,7 @@ type Stick {
   grip_kind: String
   color: String
   condition: Condition
-  price_new: Float
+  price_new: Float!
   availability: Availability
 }
 
@@ -88,11 +87,11 @@ type Query { // DRAFT-VERSION
 }
 
 type Mutation { // DRAFT-VERSION
-  createSki(user: User!, <All fields>): Boolean
-  updateSki(user: User!, id: Int!, <All fields>): Boolean
+  createSki(user: User!, <All fields>): Ski
+  updateSki(user: User!, ski: Ski!, <fields to change>): Boolean
   deleteSki(user: User!, id: Int!): Boolean
-  createStick(user: User!, <All fields>): Boolean
-  updateStick(user: User!, id: Int!, <All fields>): Boolean
+  createStick(user: User!, <All fields>): Stick
+  updateStick(user: User!, stick: Stick!, <fields to change>): Boolean
   deleteStick(user: User!, id: Int!): Boolean
 }
 
