@@ -84,4 +84,18 @@ enum Availability {
   DISPOSED
 }
 
+type Query { // DRAFT-VERSION
+  ski(user: User!, id: Int!): Ski
+  stick(user: User!, id: Int!): Stick
+}
+
+type Mutation { // DRAFT-VERSION
+  createSki(user: User!, <All fields>): Boolean
+  updateSki(user: User!, id: Int!, <All fields>): Boolean
+  deleteSki(user: User!, id: Int!): Boolean
+  createStick(user: User!, <All fields>): Boolean
+  updateStick(user: User!, id: Int!, <All fields>): Boolean
+  deleteStick(user: User!, id: Int!): Boolean
+}
+
 ```
