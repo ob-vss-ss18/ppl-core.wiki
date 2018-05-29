@@ -10,7 +10,7 @@ type Reservation {
 
 type Query {
   reservation(user: User!, id: Int!): Reservation
-  reservations(user: User!, cid: Int): [Reservation]
+  reservations(user: User!, cid: Int!): [Reservation]
 }
 
 type Mutation {
