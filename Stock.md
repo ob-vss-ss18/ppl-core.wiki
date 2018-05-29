@@ -43,6 +43,7 @@ enum Usage {
   FREERIDE
   TOUR
   LANGLAUF
+  PARK_PIPE
 }
 
 enum Category {
@@ -50,7 +51,6 @@ enum Category {
   SPORT
   ALLROUND
   EINSTEIGER
-  PARK_PIPE
   CLASSIC
   SKATE
 }
