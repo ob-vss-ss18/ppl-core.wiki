@@ -8,14 +8,14 @@ Die GraphQL Schnittstelle ist unter `https://ppl-[team].herokuapp.com/graphql` z
 
 | Komponente | Heroku | Postgres-DB | Email-Versand
 |---|:---:|:---:|:---:|
-|Client|-|-|-|
-|Auth|:ballot_box_with_check:|:ballot_box_with_check:|:ballot_box_with_check:|
-|Stock|:ballot_box_with_check:|:ballot_box_with_check:|-|
-|Customer|:ballot_box_with_check:|:ballot_box_with_check:|-|
-|PriceCalculator|:ballot_box_with_check:|-|-|
-|Reservation|:ballot_box_with_check:|:ballot_box_with_check:|:ballot_box_with_check:|
-|Billing&Mailing|:ballot_box_with_check:|:ballot_box_with_check:|:ballot_box_with_check:|
-|Leasing|:ballot_box_with_check:|:ballot_box_with_check:|-|
+|[Client](https://github.com/ob-vss-ss18/ppl-core/wiki/Client)|-|-|-|
+|[Auth](https://github.com/ob-vss-ss18/ppl-core/wiki/Auth)|:ballot_box_with_check:|:ballot_box_with_check:|:ballot_box_with_check:|
+|[Stock](https://github.com/ob-vss-ss18/ppl-core/wiki/Stock)|:ballot_box_with_check:|:ballot_box_with_check:|-|
+|[Customer](https://github.com/ob-vss-ss18/ppl-core/wiki/Customer)|:ballot_box_with_check:|:ballot_box_with_check:|-|
+|[PriceCalculator](https://github.com/ob-vss-ss18/ppl-core/wiki/PriceCalculator)|:ballot_box_with_check:|-|-|
+|[Reservation](https://github.com/ob-vss-ss18/ppl-core/wiki/Reservation)|:ballot_box_with_check:|:ballot_box_with_check:|:ballot_box_with_check:|
+|[BillingMailing](https://github.com/ob-vss-ss18/ppl-core/wiki/BillingMailing)|:ballot_box_with_check:|:ballot_box_with_check:|:ballot_box_with_check:|
+|[Leasing](https://github.com/ob-vss-ss18/ppl-core/wiki/Leasing)|:ballot_box_with_check:|:ballot_box_with_check:|-|
 
 ## Authentifizierung
 
