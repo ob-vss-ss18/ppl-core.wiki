@@ -18,10 +18,16 @@ input Item {
   discout_perc: Float
   discout_abs: Float
   itemType: ItemType
+  condition: Condition
 }
 
 enum ItemType {
   SKI
   SHOE
+}
+
+enum Condition {
+  NEW
+  USED
 }
 ```
