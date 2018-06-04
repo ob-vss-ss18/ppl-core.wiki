@@ -1,0 +1,1 @@
+Leasing verwaltet den Leih- bzw. Leasingvorgang und bestehende Verträge.
