@@ -1,1 +1,1 @@
-Leasing verwaltet den Leih- bzw. Leasingvorgang und bestehende Verträge.
+Leasing verwaltet den Leih- bzw. Leasingvorgang und bestehende Verträge. Nachdem im Client die Items zusammengestellt wurden, werden diese mit ppl-stock auf Verfügbarkeit überprüft (und als geliehen markeiert), mit ppl-pricecalculator der Preis berechnet (Familienrabatt und bestehende bzw. vergangene Verleihvorgänge) und anschließend eine Rechnung mittels ppl-billingmailing erstellt.
