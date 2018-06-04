@@ -8,7 +8,7 @@ type Ski {
   usage: [Usage]
   category: [Category]
   usertype: [Usertype]
-  sex: [Sex]
+  gender: [Gender]
   manufacturer: String!
   modell: String!
   length: Int
@@ -61,7 +61,7 @@ enum Usertype {
   ADULT
 }
 
-enum Sex {
+enum Gender {
   UNI
   MALE
   FEMALE
