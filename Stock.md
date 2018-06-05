@@ -24,7 +24,7 @@ type Stick {
   id: Int!
   usage: [Usage]
   usertype: [Usertype]
-  sex: [Sex]
+  gender: [Gender]
   manufactorer: String!
   modell: String!
   length: Int
