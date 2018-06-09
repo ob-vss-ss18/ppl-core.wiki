@@ -23,7 +23,7 @@ input Item {
 
 enum ItemType {
   SKI
-  SHOE
+  STICK
 }
 
 enum Condition {
