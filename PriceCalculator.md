@@ -2,23 +2,22 @@ Der PriceCalculator-Service ist für die Berechnung von Leasing- und Verleihvorg
 
 ```graphql
 input Calculation {
-  type: CalcType
   items: [Item]
-  family_discount: Int
-}
-
-enum CalcType {
-  RENTAL
-  LEASING
 }
 
 input Item {
+  family_discount: Int!
+  discout_perc: Float!
+  additional_stuff: Float!
+
+  # you need id and itemType or
+  # price_new, condition and amortisation_factor
   id: Int
-  price_new: Float
-  discout_perc: Float
-  discout_abs: Float
   itemType: ItemType
+
+  price_new: Float
   condition: Condition
+  amortisation_factor: Float
 }
 
 enum ItemType {
