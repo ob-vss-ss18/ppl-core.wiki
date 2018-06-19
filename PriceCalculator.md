@@ -11,7 +11,7 @@ input Item {
   discout_perc: Float!
   additional_stuff: Float!
 
-  # you need id and itemType or
+  # you need id and itemType (not supportet yet) or
   # price_new, condition and amortisation_factor
   id: Int
   itemType: ItemType
